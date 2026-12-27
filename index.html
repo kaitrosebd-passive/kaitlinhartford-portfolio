@@ -619,6 +619,8 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
 .two{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
 .hp{position:absolute; left:-9999px}
 .fine{color:var(--muted); font-size:14.5px; margin:-6px 0 0}
+footer .foot-link{color:var(--muted); text-decoration:underline; text-underline-offset:3px}
+footer .foot-link:hover{color:var(--ink)}
 #form-status{margin:0; font-weight:600}
 #form-status.ok{color:var(--mint)}
 .err{color:var(--errc,#FF9DB0)}
@@ -733,6 +735,7 @@ footer{display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px
         <div class="cta-row">
           <a class="btn solid" href="#work">See the work</a>
           <a class="btn" href="#consulting">Hire me for consulting</a>
+          <a class="btn" href="/assets/Kaitlin_Hartford_Resume.pdf" download>Download resume</a>
         </div>
       </div>
       <div class="portrait">
@@ -761,7 +764,7 @@ footer{display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px
       </div>
       <div class="trio reveal">
         <div class="glass"><h3>Shadow before building</h3><p>Years of interviewing and shadowing support, fraud, finance and outside customers shaped the platform relaunch.</p></div>
-        <div class="glass"><h3>Make hard things kind</h3><p>Plain-language copy, warnings instead of blocks, and consent flows that say exactly what someone is agreeing to.</p></div>
+        <div class="glass"><h3>Make hard things kind</h3><p>Plain-language copy, screen-reader-friendly styling, warnings instead of blocks, and consent flows that say exactly what someone is agreeing to.</p></div>
         <div class="glass"><h3>Co-design with skeptics</h3><p>Superuser co-design and train-the-trainer sessions turn doubtful power users into champions.</p></div>
       </div>
     </section>
@@ -810,7 +813,7 @@ footer{display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px
     <section id="overtime" aria-labelledby="ot-h">
       <svg class="flourish" viewBox="0 0 400 40" aria-hidden="true"><use href="#flourish"/></svg>
       <div class="sec-head reveal">
-        <p class="eyebrow">Case study 2 &middot; How I use AI day to day</p>
+        <p class="eyebrow">Case study 2 &middot; Take-home exercise &middot; How I use AI day to day</p>
         <h2 id="ot-h">Crew weren't underpaid. They just couldn't see the rule.</h2>
       </div>
       <div class="case">
@@ -1250,7 +1253,7 @@ footer{display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px
       </div>
       <p class="quote reveal">&ldquo;I've sat on the front line at Netflix support, managed the front line at iSoldIt, and designed for the front line at CD Baby.&rdquo;</p>
       <ol class="steps">
-        <li class="glass reveal"><p class="when">Jan 2026 &ndash; Present</p><h3>Independent Product Consultant</h3><p>Contract product work: analytics and CX audits, product advisory and prototyping.</p></li>
+        <li class="glass reveal"><p class="when">Jan 2026 &ndash; Present</p><h3>Independent Product Consultant</h3><p>Contract product work: analytics and CX audits, product advisory and prototyping. Current contract: senior product manager for a public-sector CX analytics program.</p></li>
         <li class="glass reveal"><p class="when">Aug 2018 &ndash; Jan 2026</p><h3>Senior Product Manager, CD Baby</h3><p>Platform, partners, rights and royalties, internal tools, onboarding and checkout.</p></li>
         <li class="glass reveal"><p class="when">Aug 2015 &ndash; Aug 2018</p><h3>Operations Support Specialist, CD Baby</h3><p>Frontline operations, QA, process work and the Brain escalation channel.</p></li>
         <li class="glass reveal"><p class="when">Apr 2010 &ndash; Jun 2015</p><h3>Customer Support, Netflix</h3><p>About 100 calls a day at the Real Time Expert level, plus coaching reps on other teams.</p></li>
@@ -1267,7 +1270,7 @@ footer{display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px
       <p class="how reveal">I write requirements and prototype in Figma and V0, then work closely with engineering and data teams who ship the production code. My SQL is intermediate.</p>
       <div class="kit">
         <div class="glass reveal"><h3>Product and delivery</h3><ul><li>Azure DevOps</li><li>Jira</li><li>Confluence</li><li>Trello</li><li>Miro</li><li>FigJam</li><li>LucidChart</li><li>Agile and Scrum</li></ul></div>
-        <div class="glass reveal"><h3>Design and prototyping</h3><ul><li>Figma</li><li>V0</li><li>shadcn/ui</li><li>Adobe Creative Cloud</li><li>Hotjar</li><li>Dovetail</li><li>Screen-reader-friendly styling</li></ul></div>
+        <div class="glass reveal"><h3>Design and prototyping</h3><ul><li>Figma</li><li>V0</li><li>shadcn/ui</li><li>Adobe Creative Cloud</li><li>Hotjar</li><li>Dovetail</li></ul></div>
         <div class="glass reveal"><h3>Data and analytics</h3><ul><li>Snowflake</li><li>dbt</li><li>Looker</li><li>Power BI</li><li>Amplitude</li><li>Mixpanel</li><li>Pendo</li><li>PostHog</li><li>Google Analytics</li><li>T-SQL</li></ul></div>
         <div class="glass reveal"><h3>CRM and support</h3><ul><li>Salesforce</li><li>Microsoft Dynamics 365</li><li>HubSpot</li><li>Zendesk</li><li>Intercom</li><li>Segment</li><li>Tray</li></ul></div>
         <div class="glass reveal"><h3>Payments and identity</h3><ul><li>Stripe</li><li>Recurly</li><li>Trolley</li><li>Adyen</li><li>Auth0</li><li>Twilio MFA</li></ul></div>
@@ -1373,6 +1376,9 @@ footer{display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px
     <footer>
       <span>&copy; 2026 Kaitlin Hartford</span>
       <span>Portland, Oregon</span>
+      <a class="foot-link" href="https://www.linkedin.com/in/kaitlin-hartford-18b36792/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="foot-link" href="mailto:kaitrosebd@gmail.com">Email</a>
+      <a class="foot-link" href="/assets/Kaitlin_Hartford_Resume.pdf" download>Resume (PDF)</a>
       <button class="wr-link" type="button" id="wr-open" hidden>Need a break?</button>
       <button class="wr-link" type="button" id="kh-laser-btn" hidden aria-pressed="false">Laser pointer</button>
       <button class="wr-link" type="button" id="kh-back" hidden>Take a break</button>
@@ -1438,7 +1444,7 @@ footer{display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px
           <div class="bg-card" id="bg-card">
             <div class="bg-head"><h3>Standup Bingo</h3><span class="bg-code" id="bg-code">Card</span></div>
             <div class="bg-grid" id="bg-grid" role="group" aria-label="Your bingo card. Tap a square when you hear it in your standup."></div>
-            <div class="bg-foot"><span>kaitlinhartford.netlify.app</span><span id="bg-foot">1 marked</span></div>
+            <div class="bg-foot"><span>kaitlinhartford.com</span><span id="bg-foot">1 marked</span></div>
           </div>
           <div class="wr-msg" id="bg-msg" role="status" aria-live="polite">Ready when your standup is.</div>
           <div class="wr-controls">
@@ -1526,6 +1532,7 @@ var CONTACT = { email: "kaitrosebd@gmail.com", linkedin: "https://www.linkedin.c
   if (box) {
     if (CONTACT.email) { var a = document.createElement('a'); a.className = 'btn'; a.href = 'mailto:' + CONTACT.email; a.textContent = CONTACT.email; box.appendChild(a); }
     if (CONTACT.linkedin) { var l = document.createElement('a'); l.className = 'btn'; l.href = CONTACT.linkedin; l.target = '_blank'; l.rel = 'noopener noreferrer'; l.textContent = 'LinkedIn'; box.appendChild(l); }
+    var rz = document.createElement('a'); rz.className = 'btn'; rz.href = '/assets/Kaitlin_Hartford_Resume.pdf'; rz.setAttribute('download', ''); rz.textContent = 'Download resume'; box.appendChild(rz);
     if (!box.children.length) box.remove();
   }
 
