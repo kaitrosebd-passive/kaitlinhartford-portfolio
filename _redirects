@@ -1,2 +1,11 @@
 # Send the old Netlify address to the real domain, keeping the path (and #section links)
 https://kaitlinhartford.netlify.app/*  https://kaitlinhartford.com/:splat  301!
+
+# Hartford Consulting domain: the home page shows the consulting page
+https://www.hartfordcx.com/*        https://hartfordcx.com/:splat  301!
+https://hartfordcx.com/consulting/*  https://hartfordcx.com/       301!
+https://hartfordcx.com/sitemap.xml   /consulting/sitemap.xml        200!
+https://hartfordcx.com/robots.txt    /consulting/robots.txt         200!
+https://hartfordcx.com/              /consulting/                   200!
+# Old consulting address moves to the new domain
+https://kaitlinhartford.com/consulting/*  https://hartfordcx.com/  301!
