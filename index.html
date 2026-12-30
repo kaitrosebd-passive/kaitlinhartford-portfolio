@@ -334,6 +334,13 @@ details .muted{color:var(--muted)}
 
 /* path */
 .quote{font-family:var(--display); font-style:italic; font-size:clamp(28px,3.6vw,44px); line-height:1.15; max-width:24em; margin:0 0 36px; text-wrap:balance}
+.recs{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px; margin-top:36px}
+.rec{margin:0; padding:26px 28px; display:flex; flex-direction:column}
+.rec blockquote{margin:0; font-size:18px; line-height:1.6}
+.rec blockquote p{margin:0}
+.rec figcaption{margin-top:auto; padding-top:16px; color:var(--muted); font-size:15px}
+.rec figcaption b{display:block; color:var(--ink)}
+.recs-note{margin:14px 0 0; color:var(--muted); font-size:15px}
 .steps{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; list-style:none; padding:0; margin:0}
 .steps li{padding:22px 24px}
 .steps .when{font-weight:700; font-size:14px; letter-spacing:.06em; text-transform:uppercase; color:var(--mint); margin:0 0 8px}
@@ -1116,6 +1123,17 @@ footer{display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px
         <li class="glass reveal"><p class="when">Apr 2010 &ndash; Jun 2015</p><h3>Customer Support, Netflix</h3><p>About 100 calls a day at the Real Time Expert level, plus coaching reps on other teams.</p></li>
         <li class="glass reveal"><p class="when">Aug 2006 &ndash; Nov 2009</p><h3>Store Manager, iSoldIt</h3><p>Ran an eBay storefront with a team of 5 to 10.</p></li>
       </ol>
+      <div class="recs" aria-label="Recommendations from colleagues">
+        <figure class="rec glass reveal">
+          <blockquote><p>&ldquo;Kaitlin consistently focused on customer needs and looked for ways to streamline processes and improve outcomes for customers, colleagues, and the business. &hellip; a customer-minded, curious, and determined product leader.&rdquo;</p></blockquote>
+          <figcaption><b>Kelly Jones</b>VP, Data and Analytics, CD Baby colleague</figcaption>
+        </figure>
+        <figure class="rec glass reveal">
+          <blockquote><p>&ldquo;She is a compassionate UX advocate who cuts through complexity to find simple, elegant solutions. &hellip; Kaitlin is a superb communicator. She asks people the hard questions and follows through until she has the answers.&rdquo;</p></blockquote>
+          <figcaption><b>Patrick Billingsley</b>UX Engineer, CD Baby colleague</figcaption>
+        </figure>
+      </div>
+      <p class="recs-note reveal">From <a href="https://www.linkedin.com/in/kaitlin-hartford-18b36792/details/recommendations/">my LinkedIn recommendations</a>.</p>
     </section>
 
     <section id="toolkit" aria-labelledby="tool-h">

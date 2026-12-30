@@ -117,6 +117,15 @@ p{margin:0}
 .row h4{margin:0 0 6px; font:600 14px/1.3 var(--sans); color:var(--ink)}
 .row p{color:var(--muted); font-size:16.5px}
 .note{margin-top:24px; color:var(--muted); font-size:16px}
+/* colleague quotes */
+.quotes{margin-top:64px}
+.quotes h3{font-size:24px; margin-bottom:24px}
+.quote-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px}
+.quote{margin:0; padding:32px 32px 28px; background:var(--white); border:1px solid var(--rule); border-left:4px solid var(--violet); border-radius:14px; display:flex; flex-direction:column}
+.quote blockquote{margin:0; font-family:var(--serif); font-size:20px; line-height:1.5; color:var(--ink)}
+.quote figcaption{margin-top:auto; padding-top:20px; font-size:15.5px; color:var(--muted)}
+.quote figcaption b{display:block; color:var(--ink); font-weight:600}
+
 
 /* engagements */
 .plans{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); background:var(--white); border:1px solid var(--rule); border-radius:16px; overflow:hidden}
@@ -181,6 +190,7 @@ form .btn{justify-self:start}
 .site-foot a{color:#E3DCF7; text-decoration:none} .site-foot a:hover{text-decoration:underline}
 
 @media (max-width:980px){
+  .quote-grid{grid-template-columns:1fr}
   .site-nav{display:none}
   .hero .container{grid-template-columns:1fr; padding-top:64px}
   .hero-mark{display:none}
@@ -355,6 +365,20 @@ form .btn{justify-self:start}
         </div>
       </div>
       <p class="note">Longer versions of these stories are on <a href="https://kaitlinhartford.com/#case">Kaitlin Hartford's portfolio</a>.</p>
+      <div class="quotes" aria-labelledby="quotes-h">
+        <h3 id="quotes-h">What colleagues say</h3>
+        <div class="quote-grid">
+          <figure class="quote">
+            <blockquote><p>&ldquo;Kaitlin consistently focused on customer needs and looked for ways to streamline processes and improve outcomes for customers, colleagues, and the business. &hellip; a customer-minded, curious, and determined product leader.&rdquo;</p></blockquote>
+            <figcaption><b>Kelly Jones</b>VP, Data and Analytics, who worked with Kaitlin at CD Baby</figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote><p>&ldquo;She is a compassionate UX advocate who cuts through complexity to find simple, elegant solutions. &hellip; Kaitlin is a superb communicator. She asks people the hard questions and follows through until she has the answers.&rdquo;</p></blockquote>
+            <figcaption><b>Patrick Billingsley</b>UX Engineer, who worked with Kaitlin at CD Baby</figcaption>
+          </figure>
+        </div>
+        <p class="note">From <a href="https://www.linkedin.com/in/kaitlin-hartford-18b36792/details/recommendations/">recommendations on Kaitlin's LinkedIn profile</a>.</p>
+      </div>
     </div>
   </section>
 
